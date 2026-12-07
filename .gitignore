@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+*.log
+
+# Node
+node_modules/
+dist/
+.vite/
+*.local
+
+# Models & large files (we keep only the final inference model)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+runs/
+docs/runs/
+training/
+datasets/
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Temporary / test outputs
+tts_test_out/
+*.mp3
+*.wav

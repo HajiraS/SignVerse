@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+onnxruntime
+mediapipe==0.10.21
+pillow
+numpy
+groq
+edge-tts>=7.3.1
+python-dotenv
