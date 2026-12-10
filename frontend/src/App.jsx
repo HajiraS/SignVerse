@@ -114,7 +114,7 @@ function App() {
 
   useEffect(() => {
     if (ws.current) return
-    const socket = new WebSocket('ws://localhost:8001/ws')
+    const socket = new WebSocket(import.meta.env.VITE_WS_URL || 'ws://localhost:8001/ws')
     ws.current = socket
 
     socket.onopen = () => setConnected(true)
