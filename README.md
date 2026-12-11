@@ -97,8 +97,8 @@ sv/
 **Prerequisites:** Python 3, Node.js + npm, a [Groq API key](https://console.groq.com)
 
 ```bash
-git clone https://github.com/HajiraS/sv.git
-cd sv
+git clone https://github.com/HajiraS/SignVerse.git
+cd SignVerse
 ```
 
 **Backend**
